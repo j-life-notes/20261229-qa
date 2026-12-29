@@ -1,0 +1,7 @@
+streamlit>=1.69,<2
+fastembed>=0.10,<1
+numpy>=2,<3
+faster-whisper>=1.2,<2
+opencc-python-reimplemented>=0.1.7,<1
+psycopg[binary]>=3.3,<4
+python-dotenv>=1.2,<2
